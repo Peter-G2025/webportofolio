@@ -1,0 +1,257 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Kumbh Sans', sans-serif;
+}
+
+body {
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 100%;
+  overflow-x: hidden;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #FCF0FF; 
+  height: 88px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.2rem;
+  position: sticky;
+  top: 0;
+  z-index: 999;
+}
+
+.navbar__container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 88px;
+  width: 100%;
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 0 30px;
+}
+
+ .navbar__container img{
+    width: 200px;
+}
+
+#navbar__logo:hover {
+  opacity: 0.8;
+}
+
+.navbar__menu {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  text-align: center;
+}
+
+.navbar__item {
+  height: 88px;
+}
+
+.navbar__links {
+  color: #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  padding: 0 1rem;
+  height: 100%;
+  transition: 0.3s ease;
+}
+
+.navbar__links:hover {
+  opacity: 0.7;
+}
+
+/* Mobile Menu */
+.navbar__toggle {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+}
+
+.bar {
+  height: 3px;
+  width: 25px;
+  background: #000000;
+  margin: 4px 0;
+  transition: all 0.3s ease;
+}
+
+@media screen and (max-width: 968px) {
+    .navbar{
+
+    }
+  .navbar__toggle {
+    display: flex;
+  }
+
+  .navbar__menu {
+    display: none;
+    position: absolute;
+    top: 88px;
+    left: 0;
+    width: 100%;
+    flex-direction: column;
+    background-image: linear-gradient(to top, #FF00D0 0%, #163DB3 100%);
+  }
+
+  .navbar__menu.active {
+    display: flex;
+  }
+
+  .navbar__item {
+    width: 100%;
+  }
+
+  .navbar__links {
+    padding: 1.5rem 0;
+    width: 100%;
+    text-align: center;
+  }
+}
+
+.hero{
+    display: flex;
+}
+
+.section2 img{
+   padding-left: 350px;
+}
+
+.section1 form{
+    border-radius: 20px;
+    margin: 50px;
+    width: 445px;
+    height: 609px;
+    background-image: linear-gradient(to top, #FF00D0 0%, #163DB3 100%);
+    text-align: center;
+}
+
+.section1 form h1{
+    padding-top: 50px;
+    padding-bottom: 30px;
+    font-family: Arial;
+    color: white
+}
+
+.section1 form input{
+    width: 383px;
+    height: 57px;
+    border: none;
+    border-radius: 8px;
+}
+
+input::placeholder{
+    font-size: 20px;
+    padding-left: 10px;
+}
+
+textarea{
+    border-radius: 10px;
+    width: 383px;
+    height: 183px;
+}
+
+textarea::placeholder{
+    font-size: 20px;
+    padding-left: 10px;
+}
+
+.section1 button{
+    width: 303px;
+    height: 88px;
+    background-image: linear-gradient(to right, #FF00D0 0%, #163DB3 100%);
+    border: none;    
+    border-radius: 7px;
+}
+
+.section1 button a{
+    color: #fff;
+    text-decoration: none;
+    font-size: 32px;
+
+}
+
+@media (max-width: 576px) {
+
+    .hero{
+        flex-direction: column;      
+        align-items: center;
+        text-align: center;
+    }
+
+    .section2 img{
+        padding-left: 0;
+        width: 90%;                
+        height: auto;
+
+@media (max-width: 576px) {
+
+    .hero{
+        flex-direction: column;      
+        align-items: center;
+        text-align: center;
+    }
+
+    .section2 img{
+        padding-left: 0;
+        width: 90%;                 
+        height: auto;
+        margin-bottom: 20px;
+    }
+
+    .section1 form{
+        width: 90%;
+        height: auto;               
+        margin: 20px auto;
+        padding-bottom: 30px;
+    }
+
+    .section1 form input,
+    textarea{
+        width: 90%;
+    }
+
+    .section1 button{
+        width: 80%;
+        height: 70px;
+    }
+
+    .section1 button a{
+        font-size: 24px;
+    }
+}
+    }
+
+    .section1 form{
+        width: 400px;
+        height: auto;              
+        margin: 20px auto;
+        padding-bottom: 30px;
+    }
+
+    .section1 form input,
+    textarea{
+        width: 90%;
+    }
+
+    .section1 button{
+        width: 80%;
+        height: 70px;
+    }
+
+    .section1 button a{
+        font-size: 24px;
+    }
+}
